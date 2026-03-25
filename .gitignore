@@ -1,0 +1,13 @@
+node_modules
+.env
+dist
+build
+.DS_Store
+*.log
+.system_generated/
+test_final.log
+test_final_success.txt
+test_fetch_log.txt
+test_log.txt
+test_output.txt
+final_test.log

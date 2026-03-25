@@ -1,0 +1,15 @@
+const mongoose = require('mongoose');
+
+const chatLogSchema = new mongoose.Schema({
+  userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
+  messages: [
+    {
+      role: { type: String, enum: ['user', 'assistant'] },
+      content: String,
+      timestamp: { type: Date, default: Date.now }
+    }
+  ],
+  updatedAt: { type: Date, default: Date.now }
+});
+
+module.exports = mongoose.model('ChatLog', chatLogSchema);
